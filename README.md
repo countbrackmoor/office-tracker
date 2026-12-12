@@ -123,3 +123,7 @@ I built this for a hybrid work policy with rolling 12-week periods that overlap 
 ## License
 
 MIT. Do whatever you want with it.
+
+## Icon
+
+`icons/icon.svg` is the source (chartreuse calendar with attended / missed days). The PNGs are renders of it: `apple-touch-icon.png` (180, iPhone Home Screen), `icon-192.png` and `icon-512.png`. Re-render them when the SVG changes.
